@@ -1,0 +1,50 @@
+name,code,theme,comments,layer_names,queries,no_val,yes_val,buffers,special,runmode,gdb_file
+slopes_105,skrt105,road,#slopes along roads,skraent,none,1,105,2.5,none,1,GeoDanmark.gdb
+roadsideverge_110,vejk110,road,#road verges,vejkant,none,1,110,1.75,none,1,GeoDanmark.gdb
+paths_112,stie112,road,#paths,vejmidte,"vejkategori in ['Cykelbane langs vej', 'Cykelsti langs vej', 'Hovedsti', 'Mindre sti']",1,112,1.51,none,1,GeoDanmark.gdb
+parks_114,park114,road,#parking areas,parkering,none,1,114,3,none,1,GeoDanmark.gdb
+dirtroads_115,spor115,road,#unpaved roads and tracks,vejmidte,"overflade == 'Ubefæstet' and vejkategori in ['Lille vej', 'Anden vej', 'Adgangsvej']",1,115,1.75,none,1,GeoDanmark.gdb
+railways_120,jern120,road,#railways,jernbane,none,1,120,3.01,none,1,GeoDanmark.gdb
+smallroads_122,vu30122,road,#small roads (< 3 meter),vejmidte,"overflade == 'Befæstet' and vejkategori in ['Lille vej', 'Anden vej', 'Adgangsvej']",1,122,2.25,none,1,GeoDanmark.gdb
+mediumroads_125,vu60125,road,#medium sized roads (3-6 meter),vejmidte,overflade == 'Befæstet' and vejkategori in ['Mellem vej'],1,125,3,none,1,GeoDanmark.gdb
+largeroads_130,vu90130,road,#large roads (> 6 meter),vejmidte,"overflade == 'Befæstet' and vejkategori in ['Stor vej', 'Fordelingsrute', 'Gennemfartsrute', 'Hovedrute']",1,130,5,none,1,GeoDanmark.gdb
+pylons_150,hjsp150,road,#pylons - DISABLED: no 2026 point equivalent of hjspmast identified,hoejspaendingsledning,none,1,150,1.5,none,0,GeoDanmark.gdb
+windturbines_155,vind155,road,#wind turbines,vindmoelle,none,1,155,4.01,none,1,GeoDanmark.gdb
+builtuplow_205,lavb205,builtup,#built up areas low,lavbebyggelse,none,1,205,0,none,1,GeoDanmark.gdb
+builtuphigh_210,hojb210,builtup,#built up areas high,hoejbebyggelse,none,1,210,0,none,1,GeoDanmark.gdb
+citycenter_215,byke215,builtup,#city center,bykerne,none,1,215,0,none,1,GeoDanmark.gdb
+industry_220,indu220,builtup,#industrial areas,erhverv,none,1,220,0,none,1,GeoDanmark.gdb
+churchyard_225,kirk225,builtup,"#churchyards and cemeteries, taken as part of THEME BUILTUP if runMode = [1,2]",begravelsesomraade,none,1,225,0,none,0,GeoDanmark.gdb
+buildings_250,bygn250,buildings,#buildings,bygning,none,1,250,0,none,1,GeoDanmark.gdb
+forests_310,skov310,nature,#topographic map data forest,skov,none,1,310,0,none,1,GeoDanmark.gdb
+scrub_315,krat315,nature,#topographic map data scrub : note variable name change from shrubs_315 to scrub_315,"kratbevoksning,Markkrat_2024",none@@@none,1,315,"0,0",none,1,"GeoDanmark.gdb,Markkrat_2024.gpkg"
+sand_320,sand320,nature,#topographic map data sand flats (NOTE: new layer sandklit is sand only - no beach),sandklit,none,1,320,0,none,1,GeoDanmark.gdb
+heathland_325,hede325,nature,#topographic map data heath land,hede,none,1,325,0,none,1,GeoDanmark.gdb
+wetland_330,vaad330,nature,#topographic map data wetland,vaadomraade,none,1,330,0,none,1,GeoDanmark.gdb
+meadowprotected_355,eng355,nature,#protected meadows,BES_NATURTYPER,Natyp_kode == 1,1,355,3,none,1,BES_NATURTYPER_GDB.gdb
+heathlandprotected_360,hede360,nature,#protected heath land,BES_NATURTYPER,Natyp_kode == 2,1,360,3,none,1,BES_NATURTYPER_GDB.gdb
+drygrassland_370,over370,nature,#protected dry grassland,BES_NATURTYPER,Natyp_kode == 4,1,370,3,none,1,BES_NATURTYPER_GDB.gdb
+marshprotected_375,seng375,nature,#protected salt marshes,BES_NATURTYPER,Natyp_kode == 5,1,375,3,none,1,BES_NATURTYPER_GDB.gdb
+bog_365,mose365,wetnature,#protected bog,BES_NATURTYPER,Natyp_kode == 3,1,365,3,none,1,BES_NATURTYPER_GDB.gdb
+lakesprotected_380,soe380,wetnature,#protected lakes,BES_NATURTYPER,Natyp_kode == 6,1,380,1,none,1,BES_NATURTYPER_GDB.gdb
+lakes_440,soer440,water,#lakes,soe,none,1,440,0,none,1,GeoDanmark.gdb
+smallstreams_435,aaer435,water,#small streams (< 2.5 meter),vandloebsmidte,vandloebstype == 'Almindelig' and (midtebredde == '0-2.5' or midtebredde == 'Ukendt'),1,435,0.95,none,1,GeoDanmark.gdb
+smallstreambuffer_425,aarn425,water,#buffer for small streams (< 2.5 meter),vandloebsmidte,vandloebstype == 'Almindelig' and (midtebredde == '0-2.5' or midtebredde == 'Ukendt'),1,425,2.01,none,1,GeoDanmark.gdb
+mediumstreams_436,aaer436,water,#medium streams (2.5 - 12 meter),vandloebsmidte,vandloebstype == 'Almindelig' and midtebredde == '2.5-12',1,436,3,none,1,GeoDanmark.gdb
+mediumstreambuffer_426,aarn426,water,#buffer for medium streams (2.5 - 12 meter),vandloebsmidte,vandloebstype == 'Almindelig' and midtebredde == '2.5-12',1,426,5,none,1,GeoDanmark.gdb
+largestreams_437,aaer437,water,#large streams (> 12 meter),vandloebsmidte,vandloebstype == 'Almindelig' and midtebredde == '12-',1,437,5,none,1,GeoDanmark.gdb
+largestreambuffer_427,aarn427,water,#buffer for large streams (> 12 meter),vandloebsmidte,vandloebstype == 'Almindelig' and midtebredde == '12-',1,427,7,none,1,GeoDanmark.gdb
+lakebuffer_420,sorn420,water,#lake buffer,soe,none,1,420,2.05,none,1,GeoDanmark.gdb
+dikes_620,dige620,cultural,#dikes,dige,none,1,620,1.2,none,1,GeoDanmark.gdb
+archeological_625,fred625,cultural,"#archeological sites (GLM protected monuments on farmland, true polygon extents)",GLM_Fortidsminder_2024,none,1,625,0,none,1,GLM_Fortidsminder_2024.gpkg
+churchyard_627,kirk627,cultural,"#churchyards and cemeteries, taken as part of THEME CULTURAL if runMode = [1,1] or [1,2]",begravelsesomraade,none,1,627,0,none,1,GeoDanmark.gdb
+recreational_630,rekr630,cultural,#recreational areas (layer tekniskareal confirmed has arealtype column),tekniskareal,arealtype == 'Sportsanlæg',1,630,0,none,1,GeoDanmark.gdb
+lowcover_632,lowc632,cultural,#lowCover,ndsm_lowCoverPoly_preprocd,none,1,632,0,none,0,
+hedgerows_635,hegn635,cultural,#hedgerows,hegn,hegnstype == 'Levende',1,635,2,none,1,GeoDanmark.gdb
+copse_640,trae640,cultural,#tree groups : note variable name change from coppice_640,traegruppe,none,1,640,8,none,1,GeoDanmark.gdb
+individualtrees_641,trae641,cultural,#individual trees,trae,none,1,641,4,none,1,GeoDanmark.gdb
+gravelpits_650,raas650,cultural,#gravel pits,raastofomraade,none,1,650,0,none,1,GeoDanmark.gdb
+fields_1000,fields1000,fields,# farm fields,Marker_2024,none,1,1000,0,none,1,
+landsea,landhav,sea,#land_sea,dkland_26c05_kommuneDissolve,none,0,1,0,none,1,GeoDanmark.gdb
+ais_1100,ais1100,,#ais landcover map,,,,,,,0,
+elevation_dhm,elev_dhm,elevation,#DHM 2015 terrain elevation 10m resolution,DHM2015_terraen_10m,none,0,0,0,raster,1,

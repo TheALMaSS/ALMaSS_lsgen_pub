@@ -1,0 +1,17 @@
+# Soil classes of inputs/USDAsoiltype.gdb: the Danish soil map in USDA soil-texture classes (Adhikari et al., 2014; Aarhus
+# University), raster dataset "FAO_ALMaSS_22h25" (its internal name), 30.4 m, UTM 32N, origin 440000/6410000.
+# The raster values ARE the ALMaSS soil codes (TTypesOfSoils, LandscapeFarmingEnums.h); the mapping from the texture
+# classes is stored in the raster's own attribute table (fields FAOtexCode, FAOdesc, LegendLabel), extracted 2026-11-11.
+# Codes 5, 9, 10 and 13 do not occur; 0 (water) is not in the raster - water polygons keep soil 0 in the pipeline.
+# Total 45818985 pixels = 42344 km2 (cf. national land 43,057 km2).
+almass_code,usda_texture_code,usda_description,group,pixels,area_km2,share_of_soil_pixels
+1,S,Sand (unspecified),Light (sandy type),4891840,4520.8,0.1068
+2,LS,Loamy sand,Light (sandy type),12193946,11269.2,0.2661
+3,SL,Sandy loam,Light (sandy type),25611436,23669.1,0.5590
+4,SCL,Sandy clay loam,Light (sandy type),52009,48.1,0.0011
+6,SICL,Silty clay loam,Average (silty loam type),1748,1.6,0.0000
+7,CL,Clay loam,Heavy (clay & loam type),242249,223.9,0.0053
+8,L,Loam,Heavy (clay & loam type),1414426,1307.2,0.0309
+11,SiC,Silty clay,Heavy (clay & loam type),2118,2.0,0.0000
+12,C,Clay,Heavy (clay & loam type),11220,10.4,0.0002
+14,O,Organic & peat,Organic & peat,1397993,1292.0,0.0305

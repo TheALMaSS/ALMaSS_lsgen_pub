@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this software or the landscapes it builds, please cite the paper and the landscape data set."
+title: "ALMaSS landscape generator for Denmark"
+version: "2026.02"
+license: BSD-3-Clause
+repository-code: "https://github.com/TheALMaSS/ALMaSS_lsgen_pub"
+authors:
+  - family-names: Duan
+    given-names: Xiaodong
+    orcid: "https://orcid.org/0000-0003-2345-4155"
+  - family-names: Groom
+    given-names: Geoffrey Brian
+    orcid: "https://orcid.org/0000-0003-3820-6621"
+  - family-names: Ziółkowska
+    given-names: Elżbieta
+    orcid: "https://orcid.org/0000-0002-7213-2200"
+  - family-names: Topping
+    given-names: Christopher John
+    orcid: "https://orcid.org/0000-0003-0874-7603"
+references:
+  - type: article
+    title: "An open-source, scalable pipeline for generating high-resolution agricultural landscape models for agent-based simulation: application to ALMaSS for the whole of Denmark"
+    authors:
+      - family-names: Duan
+        given-names: Xiaodong
+      - family-names: Groom
+        given-names: Geoffrey Brian
+      - family-names: Ziółkowska
+        given-names: Elżbieta
+      - family-names: Topping
+        given-names: Christopher John
+    status: in-preparation
+  - type: data
+    title: "ALMaSS landscape models of Denmark, version 2026.02"
+    version: "2026.02"
+    doi: 10.5281/zenodo.24845879
+    license: CC-BY-4.0
+    publisher:
+      name: Zenodo
+    authors:
+      - family-names: Duan
+        given-names: Xiaodong
+      - family-names: Groom
+        given-names: Geoffrey Brian
+      - family-names: Ziółkowska
+        given-names: Elżbieta
+      - family-names: Topping
+        given-names: Christopher John

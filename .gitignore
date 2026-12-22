@@ -1,0 +1,22 @@
+# data and results are not kept in git (inputs/README.md; landscapes on Zenodo)
+/data/
+/outputs/
+/logs/
+*.gdb/
+*.gpkg
+*.tif
+*.lsb
+*.lsb.gz
+*.lse
+*.lss
+*.lsa
+*_polyref.txt
+*_farmref.txt
+# register-derived tables that can identify farms (field register, Stage 0 and Stage 3)
+*_farm_ids.csv
+MarkerInputs_*.csv
+# Python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/

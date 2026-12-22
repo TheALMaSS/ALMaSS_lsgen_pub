@@ -1,0 +1,59 @@
+{
+  "title": "ALMaSS landscape generator for Denmark (ALMaSS_lsgen)",
+  "upload_type": "software",
+  "description": "Open-source Python pipeline that builds the 1 m landscape models of the agent-based model ALMaSS for all of Denmark (653 study areas of 10 × 10 km) from public registers and map data: farm classification, rasterising and stacking of map layers, cleaning and element types, and the ALMaSS input files with soil, flower curves, openness and checks. It produced the landscape models of Denmark, version 2026.02 (https://doi.org/10.5281/zenodo.24845879).",
+  "creators": [
+    {
+      "name": "Duan, Xiaodong",
+      "affiliation": "Social-Ecological Systems Simulation centre, Department of Agroecology, Aarhus University, Denmark",
+      "orcid": "0000-0003-2345-4155"
+    },
+    {
+      "name": "Groom, Geoffrey Brian",
+      "affiliation": "Social-Ecological Systems Simulation centre, Department of Agroecology, Aarhus University, Denmark",
+      "orcid": "0000-0003-3820-6621"
+    },
+    {
+      "name": "Ziółkowska, Elżbieta",
+      "affiliation": "Social-Ecological Systems Simulation centre, Department of Agroecology, Aarhus University, Denmark; Institute of Geography and Spatial Management, Department of Geography and Geology, Jagiellonian University, Poland; Institute of Environmental Sciences, Department of Biology, Jagiellonian University, Poland",
+      "orcid": "0000-0002-7213-2200"
+    },
+    {
+      "name": "Topping, Christopher John",
+      "affiliation": "Social-Ecological Systems Simulation centre, Department of Agroecology, Aarhus University, Denmark",
+      "orcid": "0000-0003-0874-7603"
+    }
+  ],
+  "license": "BSD-3-Clause",
+  "keywords": [
+    "ALMaSS",
+    "agent-based model",
+    "agricultural landscape",
+    "landscape model",
+    "Denmark",
+    "IACS",
+    "open-source GIS",
+    "Python"
+  ],
+  "communities": [
+    {
+      "identifier": "almass"
+    }
+  ],
+  "grants": [
+    {
+      "id": "10.13039/501100000780::101081444"
+    },
+    {
+      "id": "10.13039/501100000780::101135005"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24845879",
+      "relation": "compiles",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    }
+  ]
+}

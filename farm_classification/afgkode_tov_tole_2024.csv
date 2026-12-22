@@ -1,0 +1,318 @@
+afgkode,tov_name,New_tov,tole_conv,New_tole_conv,tole_org,New_tole_org,afgroede
+1,SpringBarley,,20,,20,,Vårbyg
+2,SpringWheat,,20,,20,,Vårhvede
+3,SpringOats,,20,,20,,Vårhavre
+4,SpringBarley,,20,,20,,Blanding af vårsåede arter
+5,Maize,,20,,20,,Majs til modenhed
+6,SpringWheat,,20,,20,,"Vårhvede, brødhvede"
+7,CerealLegume,,20,,20,,Korn + bælgsæd under 50% bælgsæd
+8,SpringWheat,,20,,20,,Vårspelt
+9,WinterWheat,,20,,20,,Vinterspelt
+10,WinterBarley,,20,,20,,Vinterbyg
+11,WinterWheat,,20,,20,,Vinterhvede
+13,WinterWheat,,20,,20,,"Vinterhvede, brødhvede"
+14,WinterRye,,20,,20,,Vinterrug
+15,WinterRye,,20,,20,,Vinterhybridrug
+16,WinterRye,,20,,20,,Vintertriticale
+17,WinterWheat,,20,,20,,Blanding af efterårssåede arter
+18,CerealLegume,,20,,20,,Korn og bælgsæd (over 50 % bælgsæd)
+19,MaizeSilage,,20,,20,,Majs til modenhed med græsudlæg
+21,VegSeeds,,20,,20,,Vårraps
+22,WinterRape,,20,,20,,Vinterraps
+23,WinterRape,,20,,20,,Rybs
+24,VegSeeds,Mustard,20,,20,,Solsikke
+25,Legume_Beans,,20,,20,,Sojabønner
+26,Legume_Peas,,20,,20,,Linser
+27,Legume_Peas,,20,,20,,Kikærter
+30,Legume_Peas,,20,,20,,Ærter
+31,Legume_Beans,,20,,20,,Hestebønner
+32,Legume_Beans,,20,,20,,Lupin
+35,Legume_Peas,,20,,20,,"Bælgsæd, flerårig blanding"
+36,Legume_Peas,,20,,20,,"Bælgsæd, andre typer til modenhed blanding"
+40,SpringWheat,,20,,20,,Oliehør
+42,SpringWheat,,20,,20,,Hamp
+51,SpringWheat,,20,,20,,"Blanding bredbladet afgrøde, frø/kerne"
+52,SpringWheat,,20,,20,,Quinoa
+53,SpringWheat,,20,,20,,Boghvede
+54,Legume_Peas,,20,,20,,Bælgsæd blanding
+55,SpringWheat,,20,,20,,Vårrug
+56,SpringWheat,,20,,20,,Vårtriticale
+57,WinterBarley,WinterOats,20,,20,,Vinterhavre
+58,MaizeSilage,,20,,20,,Sorghum
+101,SeedGrassRye_Spring,,20,,20,,"Rajgræsfrø, alm."
+102,SeedGrassRye_Spring,,20,,20,,"Rajgræsfrø, alm. 1. år, efterårsudlagt"
+103,SeedGrassRye_Spring,,20,,20,,"Rajgræsfrø, ital."
+104,SeedGrassRye_Spring,,20,,20,,"Rajgræsfrø, ital. 1. år efterårsudlagt"
+105,SeedGrassRye_Spring,,20,,20,,Timothefrø
+106,SeedGrassFescue_Spring,,20,,20,,Hundegræsfrø
+107,SeedGrassFescue_Spring,,20,,20,,Engsvingelfrø
+108,SeedGrassFescue_Spring,,20,,20,,Rødsvingelfrø
+109,SeedGrassRye_Spring,,20,,20,,Rajsvingelfrø
+110,SeedGrassFescue_Spring,,20,,20,,"Svingelfrø, bakke- (tidl. Stivbladet)"
+111,SeedGrassFescue_Spring,,20,,20,,"Svingelfrø, strand-"
+112,SeedGrassFescue_Spring,,20,,20,,Engrapgræsfrø (marktype)
+113,SeedGrassFescue_Spring,,20,,20,,Engrapsgræsfrø (plænetype)
+114,SeedGrassFescue_Spring,,20,,20,,"Rapgræsfrø, alm."
+115,SeedGrassRye_Spring,,20,,20,,"Hvenefrø, alm. og krybende"
+116,SeedGrassRye_Spring,,20,,20,,"Rajgræs, hybrid"
+117,SeedGrassRye_Spring,,20,,20,,"Rajgræs, efterårsudl. hybrid"
+118,SeedGrassRye_Spring,,20,,20,,"Rajsvingelfrø, efterårsudlagt"
+120,CloverSeed,,20,,20,,Kløverfrø
+121,CloverSeed,,20,,20,,"Bælgplanter, frø"
+122,VegSeeds,Mustard,20,,20,,Kommenfrø
+123,VegSeeds,,20,,20,,Valmuefrø
+124,VegSeeds,,20,,20,,Spinatfrø
+125,VegSeeds,,20,,20,,Bederoefrø
+126,SeedGrassFescue_Spring,,20,,20,,Blanding af markfrø til udsæd
+149,PotatoSeed,,20,,20,,"Kartofler, lægge- (certificerede)"
+150,PotatoSeed,,20,,20,,"Kartofler, lægge- (egen opformering)"
+151,PotatoIndustry,,20,,20,,"Kartofler, stivelses-"
+152,Potato,,20,,20,,"Kartofler, spise- (pakkeri, vejsalg)"
+154,Potato,,20,,20,,"Kartofler, spise- (proces, skrællet kogte)"
+155,PotatoIndustry,,20,,20,,"Kartofler, pulver/granules-"
+156,PotatoIndustry,,20,,20,,"Kartofler, friteret/chips/pommes frites"
+157,Potato,,20,,20,,"Kartofler, spise- tidligt høstede med efterafgrøde"
+160,SugarBeets,,20,,20,,Sukkerroer til fabrik
+161,SugarBeets,,20,,20,,Cikorierødder
+162,SugarBeets,,20,,20,,"Blanding, andre industriafgr."
+170,FodderGrass,,20,,20,,Græs til fabrik (omdrift)
+171,FodderGrass,,20,,20,,"Lucerne, slæt"
+172,CloverGrassGrazed1,,20,,20,,"Lucernegræs, over 25% græs til slæt inkl. eget fod"
+173,FodderGrass,,20,,20,,Kløver til slæt
+174,FodderGrass,,20,,20,,Kløvergræs til fabrik
+180,VegSeeds,,20,,20,,Gul sennep
+182,VegSeeds,,20,,20,,Blanding af oliearter
+210,SpringBarleySilage,,20,,20,,"Vårbyg, helsæd"
+211,SpringBarleySilage,,20,,20,,"Vårhvede, helsæd"
+212,SpringBarleySilage,,20,,20,,"Vårhavre, helsæd"
+213,SpringBarleySilage,,20,,20,,"Blandkorn, vårsået, helsæd"
+214,CerealLegume_Whole,,20,,20,,"Korn og bælgsæd, helsæd, under 50% bælgsæd"
+215,Legume_Whole,,20,,20,,Ærtehelsæd
+216,MaizeSilage,,20,,20,,Silomajs
+217,CerealLegume_Whole,,20,,20,,"Korn og bælgsæd, helsæd (over 50 % bælgsæd)"
+218,MaizeSilage,,20,,20,,Silomajs med græsudlæg
+220,WinterBarley,,20,,20,,"Vinterbyg, helsæd"
+221,WinterWheat,,20,,20,,"Vinterhvede, helsæd"
+222,WinterRye,,20,,20,,"Vinterrug, helsæd"
+223,WinterRye,,20,,20,,"Vintertriticale, helsæd"
+230,SpringBarley_Green,,20,,20,,"Blanding af vårkorn, grønkorn"
+234,CerealLegume_Whole,,20,,20,,"Korn og bælgsæd, grønkorn, under 50% bælgsæd"
+235,WinterWheat,,20,,20,,"Blanding af vinterkorn, grønkorn"
+236,CloverGrassGrazed1,,20,,20,,"Græs med kløver/lucerne, under 50 % bælgpl. (omdri"
+237,CloverGrassGrazed1,,20,,20,,"Græs med kløver/lucerne, over 50 % bælgpl. (omdrif"
+247,CloverGrassGrazed1,,20,,20,,"Miljøgræs MVJ-tilsagn (0 N), omdrift"
+250,GrassLowYield_Perm,,26,,515,,"Permanent græs, meget lavt udbytte"
+251,GrassLowYield_Perm,,26,,515,,"Permanent græs, lavt udbytte"
+252,GrassGrazed_Perm,,35,,514,,"Permanent græs, normalt udbytte"
+254,GrassGrazed_Perm,,35,,514,,"Miljøgræs MVJ-tilsagn (0 N), permanent"
+255,GrassGrazed_Perm,,35,,514,,"Permanent græs, under 50% kløver/lucerne"
+256,GrassGrazed_Perm,,35,,514,,"Permanent kløvergræs, over 50% kløver/lucerne"
+257,GrassGrazed_Perm,,35,,514,,"Permanent græs, uden kløver"
+259,GrassGrazed_Perm,,35,,514,,"Permanent græs, fabrik, over 6 tons"
+260,CloverGrassGrazed1,,20,,20,,"Græs med kløver/lucerne, under 50 % bælgpl. (omdri"
+261,FodderGrass,,20,,20,,"Kløvergræs, over 50% kløver (omdrift)"
+262,FodderGrass,,20,,20,,"Lucernegræs, over 50% lucerne (omdrift)"
+263,FodderGrass,,20,,20,,Græs uden kløvergræs (omdrift)
+264,CloverGrassGrazed1,,20,,20,,"Græs og kløvergræs uden norm, under 50 % kløver (o"
+266,CloverGrassGrazed1,,20,,20,,"Græs under 50% kløver/lucerne, ekstremt lavt udbyt"
+267,CloverGrassGrazed1,,20,,20,,"Græs  under 50% kløver/lucerne, meget lavt udbytte"
+268,CloverGrassGrazed1,,20,,20,,"Græs under 50% kløver/lucerne, lavt udbytte (omdri"
+269,SeedGrassRye_Spring,,20,,20,,"Græs, rullegræs"
+270,GrazingPigs,,20,,20,,"Græs til udegrise, omdrift"
+271,Undefined,,33,,33,,Rekreative formål
+272,GrassGrazed_Perm,,35,,514,,Permanent græs til fabrik
+273,FodderGrass,,20,,20,,Lucerne til fabrik
+274,GrassGrazed_Perm,,35,,514,,"Permanent lucernegræs over 25% græs, til fabrik"
+276,GrassGrazed_Perm,,35,,514,,"Permanent græs og kløvergræs uden norm, under 50 %"
+277,FodderGrass,,20,,20,,
+278,GrassGrazed_Perm,,35,,514,,Permanent lucerne og lucernegræs over 50% lucerne
+279,GrassGrazed_Perm,,35,,514,,Permanent kløvergræs til fabrik
+280,FodderBeet,,20,,20,,Fodersukkerroer
+281,FodderBeet,,20,,20,,Kålroer
+282,FodderBeet,,20,,20,,Fodermarvkål
+283,Carrots,,20,,20,,Fodergulerødder
+284,CloverGrassGrazed1,,20,,20,,"Græs med vikke og andre bælgplanter, under 50 % bæ"
+285,CloverGrassGrazed1,,20,,20,,"Græs og kløvergræs uden norm, over 50 % kløver (om"
+286,GrassGrazed_Perm,,35,,514,,"Permanent græs og kløvergræs uden norm, over 50 %"
+287,GrazingPigs_Perm,,512,,513,,"Græs til udegrise, permanent"
+305,GrassGrazed_Perm,,35,,514,,"Permanent græs, uden udbetaling af økologi-tilskud"
+306,CloverGrassGrazed1,,20,,20,,"Græs i omdrift, uden udbetaling af økologi-tilskud"
+308,SetAside_SummerMow,,20,,20,,
+310,SetAside_SummerMow,,20,,20,,"Brak, slåning"
+311,FarmYoungForest_Perm,,516,,517,,Skovrejsning på tidl. landbrugsjord 1
+312,SetAside,,20,,20,,
+313,FarmForest_Perm,,510,,511,,
+316,Undefined,,33,,33,,"20-årig Udtagning med fastholdelse, ej landbrugsar"
+317,SetAside_SummerMow,,20,,20,,Vådområder med udtagning
+318,GrassLowYield_Perm,,26,,515,,"MVJ ej udtagning, ej landbrugsareal"
+319,SetAside_SummerMow,,20,,20,,"MVJ-tilsagn, Udtagning, ej landbrugsareal"
+321,GrassLowYield_Perm,,26,,515,,"Miljøtiltag, ej landbrugsarealer"
+322,GrassLowYield_Perm,,26,,515,,"Minivådområder, projekttilsagn"
+324,SetAside_AnnualFlower,,20,,20,,Blomsterbrak
+325,SetAside_AnnualFlower,,20,,20,,
+327,SetAside_SummerMow,,20,,20,,"Markbræmme, på omdrift, slåning"
+328,SetAside_AnnualFlower,,20,,20,,"Markbræmme, på omdrift, med blomsterblanding"
+329,SetAside_SummerMow,,20,,20,,
+334,SetAside,,20,,20,,
+335,SetAside,,20,,20,,
+336,SetAside_SummerMow,,20,,20,,
+337,GrassLowYield_Perm,,26,,515,,
+338,SetAside,,20,,20,,
+339,SetAside,,20,,20,,
+342,SetAside_AnnualFlower,,20,,20,,Bestøverbrak
+343,SetAside_AnnualFlower,,20,,20,,
+344,SetAside,,20,,20,,
+345,SetAside_SummerMow,,20,,20,,"Brak langs vandløb og søer, slåning (alternativ ti"
+361,Undefined,,33,,33,,Ikke støtteberettiget landbrugsareal
+400,MixedVeg,Squash,20,,20,,Asieagurker
+401,MixedVeg,Asparagus,20,,20,,Asparges
+402,Carrots,Mustard,20,,20,,Bladselleri
+403,Cabbages,,20,,20,,Blomkål
+404,Cabbages,,20,,20,,Broccoli
+405,MixedVeg,Squash,20,,20,,"Courgette, squash"
+406,Cabbages,,20,,20,,Grønkål
+407,Carrots,,20,,20,,Gulerod
+408,Cabbages,,20,,20,,Hvidkål
+409,Cabbages,,20,,20,,Kinakål
+410,Carrots,,20,,20,,Knoldselleri
+411,Carrots,Onion,20,,20,,Løg
+412,Carrots,,20,,20,,Pastinak
+413,Carrots,,20,,20,,Rodpersille
+415,MixedVeg,Onion,20,,20,,Porre
+416,Cabbages,,20,,20,,Rosenkål
+417,Carrots,,20,,20,,Rødbede
+418,Cabbages,,20,,20,,Rødkål
+420,MixedVeg,Salad,20,,20,,Salat (friland)
+421,Cabbages,,20,,20,,Savoykål
+422,MixedVeg,,20,,20,,Spinat
+423,Maize,,20,,20,,Sukkermajs
+424,Legume_Peas,,20,,20,,"Ærter, konsum"
+425,MaizeSilage,,20,,20,,Sukkermajs med græsudlæg
+426,Legume_Beans,,20,,20,,"Bønner, andre"
+427,MixedVeg,,20,,20,,Babyleaves
+428,Cabbages,,20,,20,,Spidskål
+429,MixedVeg,,20,,20,,"Jordskokker, konsum"
+430,Carrots,,20,,20,,Bladpersille
+431,MixedVeg,Onion,20,,20,,Purløg
+432,MixedVeg,Mustard,20,,20,,Krydderurter (undtagen persille og purløg)
+434,MixedVeg,,20,,20,,"Grøntsager, andre (friland)"
+448,MixedVeg,Mustard,20,,20,,"Medicinpl., en- og toårige"
+449,MixedVeg,Mustard,20,,20,,"Medicinpl., stauder"
+450,MixedVeg,,20,,20,,"Grøntsager, blandinger"
+482,GrassGrazed_Perm,,35,,514,,Skovlandbrug med permanent græs
+483,CloverGrassGrazed1,,20,,20,,Skovlandbrug med græs i omdrift
+484,SpringBarley,,20,,20,,Skovlandbrug med omdriftsafgrøder
+485,FarmForest_Perm,,510,,511,,Skovlandbrug med permanente afgrøder
+486,Undefined,,33,,33,,Hønsegård uden plantedække
+487,FarmForest_Perm,,510,,511,,"Skovlandbrug, ikke støtteberettiget"
+488,GrassGrazed_Perm,,35,,514,,"Hønsegård, permanent græs"
+489,BushFruit_Perm2,,504,,505,,Havtorn
+490,OrchOther,,56,,503,,"Hassel, træ (Corylus avellana)"
+491,BushFruit_Perm2,,504,,505,,Storfrugtet tranebær
+493,BushFruit_Perm2,,504,,505,,Surbær
+494,BushFruit_Perm2,,504,,505,,Japan kvæde
+496,SpringWheat,,20,,20,,"Medicinpl., vedplanter"
+497,PlantNursery_Perm,,214,,214,Yes,"Planteskolekulturer, vedplanter, til videresalg"
+499,Undefined,,33,,33,,Lukket system
+501,PlantNursery_Perm,,214,,214,Yes,Stauder
+502,VegSeeds,,20,,20,,Blomsterløg
+503,PlantNursery_Perm,,214,,214,Yes,En- og to-årige planter
+504,BushFruit_Perm2,,504,,505,,"Solbær, stiklingeopformering"
+506,PlantNursery_Perm,,214,,214,Yes,"Stikkelsbær, stiklingeopformering"
+509,OrchOther,,56,,503,,Trækvæde
+512,MixedVeg,Asparagus,20,,20,,Rabarber
+513,BushFruit_Perm1,,504,,505,,Jordbær
+514,BushFruit_Perm2,,504,,505,,Solbær
+515,BushFruit_Perm2,,504,,505,,Ribs
+516,BushFruit_Perm2,,504,,505,,Stikkelsbær
+517,BushFruit_Perm2,,504,,505,,Brombær
+518,BushFruit_Perm2,,504,,505,,Hindbær
+519,BushFruit_Perm2,,504,,505,,Blåbær
+520,OrchCherry,,56,,503,,Surkirsebær uden undervækst af græs
+521,OrchCherry,,56,,503,,Surkirsebær med undervækst af græs
+522,OrchOther,,56,,503,,Blomme uden undervækst af græs
+523,OrchOther,,56,,503,,Blomme med undervækst af græs
+524,OrchCherry,,56,,503,,Sødkirsebær uden undervækst af græs
+525,OrchCherry,,56,,503,,Sødkirsebær med undervækst af græs
+526,OrchOther,,56,,503,,Hyld
+527,OrchOther,,56,,503,,Hassel (Corylus maxima)
+528,OrchApple,,56,,503,,Æbler
+529,OrchPear,,56,,503,,Pærer
+530,BushFruit_Perm2,,504,,505,,Vindrue
+531,OrchOther,,56,,503,,Anden træfrugt
+532,BushFruit_Perm2,,504,,505,,Anden buskfrugt
+533,OrchOther,,56,,503,,Rønnebær
+534,BushFruit_Perm2,,504,,505,,Hyben
+535,BushFruit_Perm2,,504,,505,,Bærmispel
+536,BushFruit_Perm2,,504,,505,,Spisedruer
+537,OrchOther,,56,,503,,Valnød (almindelig)
+538,OrchOther,,56,,503,,Kastanje (ægte)
+539,BushFruit_Perm2,,504,,505,,Blandet frugt
+540,PlantNursery_Perm,,214,,214,Yes,Tomater
+541,PlantNursery_Perm,,214,,214,Yes,Agurker
+542,PlantNursery_Perm,,214,,214,Yes,Salat (drivhus)
+543,PlantNursery_Perm,,214,,214,Yes,"Grøntsager, andre (drivhus)"
+544,PlantNursery_Perm,,214,,214,Yes,Snitblomster og snitgrønt
+545,PlantNursery_Perm,,214,,214,Yes,Potteplanter
+547,PlantNursery_Perm,,214,,214,Yes,"Planteskolekulturer, stauder"
+548,PlantNursery_Perm,,214,,214,Yes,"Småplanter, en-årige"
+551,MixedVeg,Squash,20,,20,,Moskusgræskar
+552,MixedVeg,,20,,20,,Mandelgræskar
+553,MixedVeg,,20,,20,,Centnergræskar
+563,PlantNursery_Perm,,214,,214,Yes,Svampe
+564,Undefined,,33,,33,,Containerplads
+565,FarmYoungForest_Perm,,516,,517,,"Skovrejsning, direktivimplementerende uden tilsagn"
+566,FarmYoungForest_Perm,,516,,517,,"Klimaskovrejsning, national ordning ej Landbrugsst"
+567,FarmYoungForest_Perm,,516,,517,,"Klima-lavbundsprojekt, national ordning ej Landbru"
+570,BushFruit_Perm2,,504,,505,,Humle
+575,FarmForest_Perm,,510,,511,,Skovrejsning (privat) ? kulstofbinding og grundvan
+576,FarmYoungForest_Perm,,516,,517,,Skovrejsning (statslig) - forbedring af vandmiljø
+577,FarmForest_Perm,,510,,511,,Skov med biodiversitetsformål
+578,FarmYoungForest_Perm,,516,,517,,Skovrejsning (privat) - forbedring af vandmiljø og
+579,VegSeeds,,20,,20,,"Tagetes, sygdomssanerende plante"
+580,FarmForest_Perm,,510,,511,,Anden skovdrift
+581,FarmForest_Perm,,510,,511,,Skovdrift med fjernelse af ved
+582,ChristmasTrees_Perm,,506,,507,,"Pyntegrønt, økologisk jordbrug"
+583,ChristmasTrees_Perm,,506,,507,,Juletræer og pyntegrønt
+585,FarmYoungForest_Perm,,516,,517,,"Skovrejsning i projektområde, som ikke er omfattet"
+586,FarmYoungForest_Perm,,516,,517,,Offentlig skovrejsning
+587,FarmYoungForest_Perm,,516,,517,,Skovrejsning på tidl. landbrugsjord 3
+589,FarmForest_Perm,,510,,511,,Bæredygtig skovdrift
+590,FarmForest_Perm,,510,,511,,Bæredygtig skovdrift i Natura 2000-område
+591,EnergyCrop_Perm,,508,,509,,Lavskov
+592,EnergyCrop_Perm,,508,,509,,Pil
+593,EnergyCrop_Perm,,508,,509,,Poppel
+594,EnergyCrop_Perm,,508,,509,,El
+596,EnergyCrop_Perm,,508,,509,,Elefantgræs
+597,EnergyCrop_Perm,,508,,509,,Rørgræs
+650,VegSeeds,Mustard,20,,20,,"Chrysanthemum Garland, frø"
+651,VegSeeds,Mustard,20,,20,,Dildfrø
+652,VegSeeds,Mustard,20,,20,,Kinesisk kålfrø
+653,VegSeeds,Mustard,20,,20,,Karsefrø
+654,VegSeeds,Mustard,20,,20,,Rucolafrø
+655,VegSeeds,,20,,20,,"Olieræddike til frø, radisefrø"
+656,VegSeeds,,20,,20,,"Bladbedefrø, rødbedefrø"
+657,WinterRape,,20,,20,,Grønkålfrø
+658,VegSeeds,,20,,20,,Gulerodsfrø
+659,WinterRape,,20,,20,,Kålfrø (hvid- og rødkål)
+660,VegSeeds,Mustard,20,,20,,Persillefrø
+662,VegSeeds,,20,,20,,Majroefrø
+663,VegSeeds,,20,,20,,Pastinakfrø
+664,VegSeeds,,20,,20,,Skorzonerrod/skorzonerrodfrø
+666,VegSeeds,Onion,20,,20,,Purløgsfrø
+667,VegSeeds,Mustard,20,,20,,Timianfrø
+668,VegSeeds,,20,,20,,Blomsterfrø
+701,SpringBarley_Green,,20,,20,,Grønkorn af vårbyg
+702,SpringBarley_Green,,20,,20,,Grønkorn af vårhvede
+703,SpringBarley_Green,,20,,20,,Grønkorn af vårhavre
+704,SpringBarley_Green,,20,,20,,Grønkorn af vårrug
+706,WinterBarley,,20,,20,,Grønkorn af vinterbyg
+707,WinterWheat,,20,,20,,Grønkorn af vinterhvede
+708,WinterBarley,WinterOats,20,,20,,Grønkorn af vinterhavre
+709,WinterRye,,20,,20,,Grønkorn af vinterrug
+710,WinterRye,,20,,20,,Grønkorn af hybridrug
+711,WinterRye,,20,,20,,Grønkorn af vintertriticale
+900,Undefined,,33,,33,,Øvrige afgrøder
+903,FarmForest_Perm,,510,,511,,Lysåbne arealer i skov
+907,SetAside_SummerMow,,20,,20,,"Naturarealer, økologisk jordbrug"
+921,Undefined,,33,,33,,Intern kode: Bar jord
